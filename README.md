@@ -1,16 +1,87 @@
-## Hi there 👋
+# Hi there, I'm Sariya Gasimova 👋
 
-<!--
-**SariyaQ/SariyaQ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## AI Engineer | AI Educator | Applied AI Researcher
 
-Here are some ideas to get you started:
+I am passionate about building AI-powered applications that solve real problems in education.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently, I am developing practical AI tools for teachers and researchers while continuously improving my skills in Large Language Models (LLMs), Machine Learning, and Retrieval-Augmented Generation (RAG).
+
+---
+
+## 🚀 Current Focus
+
+- 🤖 AI Application Development
+- 🧠 Large Language Models (LLMs)
+- 📚 AI for Education
+- 🔍 Retrieval-Augmented Generation (RAG)
+- 📊 Machine Learning
+- 💻 Python Development
+
+---
+
+## 🛠 Tech Stack
+
+- Python
+- Streamlit
+- OpenAI API
+- Pydantic
+- ReportLab
+- Pandas
+- Scikit-learn
+- Git & GitHub
+
+---
+
+## 📌 Featured Projects
+
+### 🤖 AI Exam Generator
+
+Generate AI-powered exams with:
+
+- Multiple question types
+- OpenAI API
+- Structured Outputs
+- Pydantic validation
+- PDF Export
+- Streamlit Interface
+
+---
+
+### 📈 Student Performance Predictor
+
+Machine Learning application for predicting student performance using:
+
+- Python
+- Scikit-learn
+- Pandas
+- Streamlit
+
+---
+
+## 🌱 Currently Learning
+
+- Retrieval-Augmented Generation (RAG)
+- FastAPI
+- Docker
+- Vector Databases
+- AI System Design
+
+---
+
+## 🎯 2026 Goals
+
+- Build production-ready AI applications
+- Publish AI education tools
+- Contribute to open-source AI projects
+- Expand my AI Engineer portfolio
+
+---
+
+## 📫 Connect with Me
+
+- LinkedIn: *(add your profile link here later)*
+- GitHub: https://github.com/SariyaQ
+
+---
+
+⭐ Always learning. Always building.
