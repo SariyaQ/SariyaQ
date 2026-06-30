@@ -79,7 +79,7 @@ Machine Learning application for predicting student performance using:
 
 ## 📫 Connect with Me
 
-- LinkedIn: *(add your profile link here later)*
+- LinkedIn: https://www.linkedin.com/in/sariya-gasimova-012b0b289/?locale=en
 - GitHub: https://github.com/SariyaQ
 
 ---
